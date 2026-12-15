@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy Policy for ShelfDiff: Inventory Count (com.oshima.shelfdiff) — an offline-first Android barcode stocktake and inventory variance app.">
+  <title>Privacy Policy — ShelfDiff: Inventory Count</title>
+  <style>
+    /* =====================================================================
+       Design Tokens — Aligned with Top 3 Apps Minimal Utility Aesthetic
+       To reuse for PairSheet or Modbus Stability Tester, adjust --accent*
+       ===================================================================== */
+    :root {
+      --bg: #F7F8FA;
+      --surface: #FFFFFF;
+      --surface-subtle: #F1F5F9;
+      --text-primary: #0F172A;
+      --text-secondary: #475569;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+      --accent: #0D9488;
+      --accent-soft: rgba(13, 148, 136, 0.10);
+      --accent-border: rgba(13, 148, 136, 0.28);
+      --link: #0F766E;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-pill: 999px;
+      --max-width: 760px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F172A;
+        --surface: #1E293B;
+        --surface-subtle: #162032;
+        --text-primary: #F1F5F9;
+        --text-secondary: #CBD5E1;
+        --text-muted: #94A3B8;
+        --border: #334155;
+        --accent: #2DD4BF;
+        --accent-soft: rgba(45, 212, 191, 0.12);
+        --accent-border: rgba(45, 212, 191, 0.30);
+        --link: #5EEAD4;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header.page-header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      margin-bottom: 14px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-pill);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+    }
+
+    .meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .summary-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-lg);
+      padding: 20px 24px;
+      margin-bottom: 32px;
+    }
+
+    .summary-card h2 {
+      margin: 0 0 12px;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+
+    .summary-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px 20px;
+    }
+
+    .summary-grid li {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .summary-grid li::before {
+      content: "\2713";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    main section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    main section h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+
+    main section p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    main section p:last-child {
+      margin-bottom: 0;
+    }
+
+    main section ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    main section ul:last-child {
+      margin-bottom: 0;
+    }
+
+    main section li {
+      margin-bottom: 8px;
+    }
+
+    main section li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    code.inline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      opacity: 0.85;
+    }
+
+    .contact-box {
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-top: 12px;
+      font-size: 15px;
+    }
+
+    .contact-box p {
+      margin: 0 0 6px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer.page-footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 16px 48px;
+      }
+
+      .summary-card,
+      main section {
+        padding: 18px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #000000;
+      }
+
+      .summary-card,
+      main section {
+        border: 1px solid #CBD5E1;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <div class="badge">Privacy Policy</div>
+      <h1>ShelfDiff: Inventory Count</h1>
+      <p class="meta">
+        <span>Package: <code>com.oshima.shelfdiff</code></span>
+        <span>Effective Date: <strong>December 15, 2026</strong></span>
+      </p>
+    </header>
+
+    <aside class="summary-card" aria-label="Privacy at a glance">
+      <h2>Privacy at a Glance</h2>
+      <ul class="summary-grid">
+        <li>Works offline — no account or cloud required</li>
+        <li>Inventory data never sent to developer servers</li>
+        <li>No ads or developer analytics/tracking SDKs</li>
+        <li>Camera is optional and strictly on-device</li>
+        <li>Files accessed only via your explicit selection</li>
+        <li>Google Play Billing &amp; ML Kit handle purchases &amp; SDK diagnostics</li>
+      </ul>
+    </aside>
+
+    <main>
+      <section id="overview">
+        <h2>1. Overview</h2>
+        <p>
+          This Privacy Policy explains how <strong>ShelfDiff: Inventory Count</strong>
+          (<code class="inline">com.oshima.shelfdiff</code>, referred to as &ldquo;ShelfDiff&rdquo; or &ldquo;the App&rdquo;),
+          published by <strong>BigIsland</strong>, handles information on your Android device.
+        </p>
+        <p>
+          ShelfDiff is designed as an offline-first inventory counting and variance checking utility.
+          You can import expected stock lists, scan barcodes, review discrepancies, and export spreadsheets or
+          PDF reports without creating an account or connecting to any developer-operated server.
+        </p>
+      </section>
+
+      <section id="data-collection">
+        <h2>2. Data Collection &amp; Local-Only Inventory Processing</h2>
+        <p>
+          <strong>We do not collect, transmit, sell, or store your inventory data on any developer server.</strong>
+          All inventory data you create or import in ShelfDiff stays locally on your device, including:
+        </p>
+        <ul>
+          <li>Stocktake sessions, imported CSV/TSV expected stock lists, and location selections</li>
+          <li>Scanned barcodes, SKU counts, manual adjustments, notes, and append-only scan logs</li>
+          <li>Optional auditor names entered for PDF reports and your app preferences</li>
+          <li>Exported reports (<code class="inline">.xlsx</code>, <code class="inline">.csv</code>, <code class="inline">.pdf</code>) and local backup files (<code class="inline">.zip</code>)</li>
+        </ul>
+        <p>
+          This information is stored locally using Android&rsquo;s on-device database (SQLite / Room) and
+          preferences storage (DataStore).
+        </p>
+      </section>
+
+      <section id="google-components">
+        <h2>3. No Ads or Developer Analytics &amp; Bundled Google Libraries</h2>
+        <p>
+          ShelfDiff displays <strong>no advertisements</strong> and integrates <strong>no third-party advertising
+          networks or developer-operated analytics, crash-reporting, or user-tracking SDKs</strong>.
+        </p>
+        <p>
+          ShelfDiff does not send your inventory data, files, scans, or camera images to us or to any server we
+          operate. The App uses <strong>Google Play Billing</strong> for optional in-app purchases and
+          <strong>Google&rsquo;s ML Kit Barcode Scanning</strong> library for on-device barcode recognition.
+          While barcode decoding happens locally on your device, these Google components may use a network
+          connection to process or verify purchases and may send limited technical diagnostics (such as app
+          version, device model, and SDK performance data) to Google under the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2>4. Device Permissions</h2>
+        <ul>
+          <li>
+            <strong>Camera (<code class="inline">android.permission.CAMERA</code>) — Optional:</strong>
+            Used strictly for real-time, <strong>on-device barcode scanning</strong>. Camera frames are processed
+            temporarily in device memory to recognize barcode values. ShelfDiff never saves camera photos or
+            videos and never transmits camera imagery off your device. Camera access is optional — manual code
+            entry and external Bluetooth/USB HID barcode scanners work without granting camera permission.
+          </li>
+          <li>
+            <strong>Vibration (<code class="inline">android.permission.VIBRATE</code>):</strong>
+            Used solely to provide optional haptic feedback when a barcode is scanned.
+          </li>
+          <li>
+            <strong>Network Access (<code class="inline">android.permission.INTERNET</code>, <code class="inline">android.permission.ACCESS_NETWORK_STATE</code>):</strong>
+            Used by the bundled Google Play Billing and Google ML Kit libraries to process or verify purchases,
+            restore Pro status, and send limited SDK diagnostics to Google. ShelfDiff itself does not upload
+            your inventory data, files, scans, or camera frames.
+          </li>
+          <li>
+            <strong>No Broad Storage Permission:</strong>
+            ShelfDiff does not request broad access to your device&rsquo;s photos, media, or external storage.
+          </li>
+        </ul>
+      </section>
+
+      <section id="files-sharing">
+        <h2>5. File Access, Exports &amp; User-Initiated Sharing</h2>
+        <p>
+          ShelfDiff accesses external files <strong>only when you explicitly choose them</strong> using the
+          Android Storage Access Framework (SAF) system file picker:
+        </p>
+        <ul>
+          <li><strong>Import:</strong> Reading a CSV, TSV, or tab-delimited text file or restoring a local backup <code class="inline">.zip</code> file that you select.</li>
+          <li><strong>Save to Device:</strong> Saving exported <code class="inline">.xlsx</code>, <code class="inline">.csv</code>, <code class="inline">.pdf</code>, or backup <code class="inline">.zip</code> files to the folder you pick.</li>
+          <li><strong>Share:</strong> When you tap Share, Android hands the exported file to the receiving app you select (such as email, cloud storage, or messaging). Sharing occurs strictly at your request and is governed by the privacy policy of the app you choose.</li>
+        </ul>
+      </section>
+
+      <section id="in-app-purchases">
+        <h2>6. In-App Purchases (Google Play Billing)</h2>
+        <p>
+          ShelfDiff offers optional Pro upgrades — a one-time Lifetime purchase or an auto-renewing Yearly
+          subscription (which you can manage or cancel anytime in Google Play) — processed exclusively through
+          <strong>Google Play Billing</strong>.
+        </p>
+        <ul>
+          <li>All payment details, billing transactions, taxes, receipts, and purchase history are processed and managed directly by Google.</li>
+          <li>The App queries Google Play to verify purchases and restore Pro status; this requires a network connection. We do not receive purchase tokens or payment card details on any server.</li>
+          <li>To ensure Pro features continue working reliably offline (such as inside warehouses with limited reception), ShelfDiff caches your Pro entitlement status locally on your device.</li>
+        </ul>
+        <p>
+          For details on how Google handles billing and purchase data, please review the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section id="retention-deletion">
+        <h2>7. Data Retention, Backups &amp; Deletion</h2>
+        <p>
+          Because ShelfDiff stores your inventory data locally on your device, you control retention, backup,
+          and deletion:
+        </p>
+        <ul>
+          <li><strong>Delete in-app:</strong> Delete individual stocktake sessions directly inside ShelfDiff at any time.</li>
+          <li><strong>Delete all local data:</strong> Clear the App&rsquo;s storage via Android System Settings or uninstall ShelfDiff to permanently erase all local databases and preferences.</li>
+          <li><strong>Local ZIP backups &amp; exported files:</strong> You can create or restore local <code class="inline">.zip</code> backups through Settings using Android&rsquo;s system file picker. Any exported reports or backup ZIP files you save to device folders or third-party cloud drives remain under your control and can be deleted through your file manager or cloud provider.</li>
+          <li><strong>Android Automatic Backup:</strong> Your stocktake database may be included in Android&rsquo;s automatic backup to your Google account if you have Android Backup enabled in your device settings. Pro entitlement status and app preferences are excluded from Android backup and are re-checked with Google Play.</li>
+        </ul>
+      </section>
+
+      <section id="children">
+        <h2>8. Children&rsquo;s Privacy</h2>
+        <p>
+          ShelfDiff is a business and inventory utility intended for general adult and workplace use. It is not
+          directed to children under 13 (or the applicable age of digital consent in your jurisdiction), and we
+          do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app improvements or legal requirements.
+          Any updates will be posted on this page with a revised Effective Date.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>10. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or how ShelfDiff handles data on your device,
+          please contact us:
+        </p>
+        <div class="contact-box">
+          <p><strong>Developer:</strong> BigIsland</p>
+          <p><strong>App:</strong> ShelfDiff: Inventory Count (<code class="inline">com.oshima.shelfdiff</code>)</p>
+          <p><strong>Support Email:</strong> <a href="mailto:kengo-oshima-ai@muse.ai">kengo-oshima-ai@muse.ai</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <span>ShelfDiff: Inventory Count (<code class="inline">com.oshima.shelfdiff</code>)</span>
+      <span>Effective Date: December 15, 2026</span>
+    </footer>
+  </div>
+</body>
+</html>
